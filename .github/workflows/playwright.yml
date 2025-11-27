@@ -21,4 +21,4 @@ jobs:
         FIRST_NAME: ${{ secrets.FIRST_NAME }}
         LAST_NAME: ${{ secrets.LAST_NAME }}
         ZIP: ${{ secrets.ZIP }}
-      run: pytest
+      run: pytest --headless
