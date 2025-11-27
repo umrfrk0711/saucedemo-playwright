@@ -15,4 +15,10 @@ jobs:
         pip install playwright pytest pytest-playwright python-dotenv
         python -m playwright install --with-deps
     - name: Run tests
+      env:
+        SAUCE_USERNAME: ${{ secrets.SAUCE_USERNAME }}
+        PASSWORD: ${{ secrets.PASSWORD }}
+        FIRST_NAME: ${{ secrets.FIRST_NAME }}
+        LAST_NAME: ${{ secrets.LAST_NAME }}
+        ZIP: ${{ secrets.ZIP }}
       run: pytest
